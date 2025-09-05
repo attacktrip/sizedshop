@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sized Shop</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap');
+        body {
+            font-family: 'Orbitron', sans-serif;
+            background-color: #000000;
+            color: white;
+            position: relative;
+            overflow-x: hidden;
+        }
+        body::before {
+            content: "SIZED";
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 30vw;
+            font-weight: bold;
+            color: rgba(157, 0, 255, 0.1);
+            z-index: -1;
+            pointer-events: none;
+            transform: rotate(-15deg);
+        }
+        .neon-text {
+            color: #fff;
+            text-shadow: 0 0 8px rgba(157, 0, 255, 0.5);
+        }
+        .neon-box {
+            border: 1px solid #9d00ff;
+            transition: all 0.3s ease;
+            background-color: rgba(0, 0, 0, 0.7);
+            box-shadow: 0 0 15px rgba(157, 0, 255, 0.5);
+        }
+        .neon-box:hover {
+            transform: scale(1.03);
+            background-color: rgba(0, 0, 0, 0.8);
+            box-shadow: 0 0 25px rgba(157, 0, 255, 0.9);
+        }
+        a {
+            text-shadow: 0 0 5px rgba(157, 0, 255, 0.5);
+        }
+        a:hover {
+            text-shadow: 0 0 10px rgba(157, 0, 255, 0.7);
+        }
+    </style>
+</head>
+<body class="min-h-screen">
+    <div class="container mx-auto px-4 py-12">
+        <!-- Main Title -->
+        <div class="text-center mb-16" data-aos="fade-down">
+            <h1 class="text-6xl md:text-8xl font-bold neon-text">SIZED SHOP</h1>
+            <h2 class="text-2xl md:text-3xl mt-6 neon-text">ФИЗИЧЕСКИЕ АККАУНТЫ</h2>
+        </div>
+
+        <!-- Account Cards -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8" data-aos="fade-up">
+            <!-- Russia Card -->
+            <div class="bg-black p-6 rounded-lg neon-box">
+                <div class="flex justify-between items-center mb-4">
+                    <h3 class="text-xl font-bold neon-text">РОССИЯ</h3>
+                </div>
+                <div class="space-y-2">
+                    <p class="text-gray-300">5 лет отлеги</p>
+                    <p class="text-2xl font-bold neon-text">5$</p>
+                </div>
+                <a href="https://t.me/fuckedtrip" class="mt-6 w-full py-2 bg-purple-800 hover:bg-purple-600 rounded-md transition duration-300 flex items-center justify-center hover:shadow-lg hover:shadow-purple-800/70">
+                    Купить
+                </a>
+            </div>
+
+            <!-- USA Card -->
+            <div class="bg-black p-6 rounded-lg neon-box">
+                <div class="flex justify-between items-center mb-4">
+                    <h3 class="text-xl font-bold neon-text">США</h3>
+                </div>
+                <div class="space-y-2">
+                    <p class="text-gray-300">5 лет отлеги</p>
+                    <p class="text-2xl font-bold neon-text">3.5$</p>
+                </div>
+                <a href="https://t.me/fuckedtrip" class="mt-6 w-full py-2 bg-purple-900 hover:bg-purple-700 rounded-md transition duration-300 flex items-center justify-center hover:shadow-lg hover:shadow-purple-900/70">
+                    Купить
+                </a>
+            </div>
+
+            <!-- Bangladesh Card -->
+            <div class="bg-black p-6 rounded-lg neon-box">
+                <div class="flex justify-between items-center mb-4">
+                    <h3 class="text-xl font-bold neon-text">БАНГЛАДЕШ</h3>
+                </div>
+                <div class="space-y-2">
+                    <p class="text-gray-300">5 лет отлеги</p>
+                    <p class="text-2xl font-bold neon-text">4$</p>
+                </div>
+                <a href="https://t.me/fuckedtrip" class="mt-6 w-full py-2 bg-purple-900 hover:bg-purple-700 rounded-md transition duration-300 flex items-center justify-center hover:shadow-lg hover:shadow-purple-900/50">
+                    Купить
+                </a>
+            </div>
+
+            <!-- Australia Card -->
+            <div class="bg-black p-6 rounded-lg neon-box">
+                <div class="flex justify-between items-center mb-4">
+                    <h3 class="text-xl font-bold neon-text">АВСТРАЛИЯ</h3>
+                </div>
+                <div class="space-y-2">
+                    <p class="text-gray-300">5 лет отлеги</p>
+                    <p class="text-2xl font-bold neon-text">4$</p>
+                </div>
+                <a href="https://t.me/fuckedtrip" class="mt-6 w-full py-2 bg-purple-900 hover:bg-purple-700 rounded-md transition duration-300 flex items-center justify-center hover:shadow-lg hover:shadow-purple-900/50">
+                    Купить
+                </a>
+            </div>
+        </div>
+
+        <!-- Manuals Section -->
+        <div class="text-center mb-16 mt-20" data-aos="fade-down">
+            <h2 class="text-2xl md:text-3xl neon-text">ПРИВАТНЫЕ МАНУАЛЫ</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-20" data-aos="fade-up">
+            <!-- Swatting Card -->
+            <div class="bg-black p-6 rounded-lg neon-box">
+                <div class="flex justify-between items-center mb-4">
+                    <h3 class="text-xl font-bold neon-text">СВАТТИНГ</h3>
+                </div>
+                <div class="space-y-2">
+                    <p class="text-gray-300">Полное руководство</p>
+                    <p class="text-2xl font-bold neon-text">2$</p>
+                </div>
+                <a href="https://t.me/fuckedtrip" class="mt-6 w-full py-2 bg-purple-900 hover:bg-purple-700 rounded-md transition duration-300 flex items-center justify-center hover:shadow-lg hover:shadow-purple-900/50">
+                    Купить
+                </a>
+            </div>
+
+            <!-- Anonymity Card -->
+            <div class="bg-black p-6 rounded-lg neon-box">
+                <div class="flex justify-between items-center mb-4">
+                    <h3 class="text-xl font-bold neon-text">АНОНИМНОСТЬ</h3>
+                </div>
+                <div class="space-y-2">
+                    <p class="text-gray-300">Полное руководство</p>
+                    <p class="text-2xl font-bold neon-text">2$</p>
+                </div>
+                <a href="https://t.me/fuckedtrip" class="mt-6 w-full py-2 bg-purple-900 hover:bg-purple-700 rounded-md transition duration-300 flex items-center justify-center hover:shadow-lg hover:shadow-purple-900/50">
+                    Купить
+                </a>
+            </div>
+
+            <!-- OSINT Card -->
+            <div class="bg-black p-6 rounded-lg neon-box">
+                <div class="flex justify-between items-center mb-4">
+                    <h3 class="text-xl font-bold neon-text">OSINT</h3>
+                </div>
+                <div class="space-y-2">
+                    <p class="text-gray-300">Полное руководство</p>
+                    <p class="text-2xl font-bold neon-text">2$</p>
+                </div>
+                <a href="https://t.me/fuckedtrip" class="mt-6 w-full py-2 bg-purple-900 hover:bg-purple-700 rounded-md transition duration-300 flex items-center justify-center hover:shadow-lg hover:shadow-purple-900/50">
+                    Купить
+                </a>
+            </div>
+
+            <!-- Take Down Card -->
+            <div class="bg-black p-6 rounded-lg neon-box">
+                <div class="flex justify-between items-center mb-4">
+                    <h3 class="text-xl font-bold neon-text">СНОС</h3>
+                </div>
+                <div class="space-y-2">
+                    <p class="text-gray-300">Полное руководство</p>
+                    <p class="text-2xl font-bold neon-text">2$</p>
+                </div>
+                <a href="https://t.me/fuckedtrip" class="mt-6 w-full py-2 bg-purple-900 hover:bg-purple-700 rounded-md transition duration-300 flex items-center justify-center hover:shadow-lg hover:shadow-purple-900/50">
+                    Купить
+                </a>
+            </div>
+        </div>
+
+        <!-- Telegram Premium Section -->
+        <div class="text-center mb-16 mt-20" data-aos="fade-down">
+            <h2 class="text-2xl md:text-3xl neon-text">ТЕЛЕГРАМ ПРЕМИУМ</h2>
+        </div>
+
+        <div class="grid grid-cols-1 gap-8 mb-20" data-aos="fade-up">
+            <!-- Premium Card -->
+            <div class="bg-black p-6 rounded-lg neon-box max-w-md mx-auto">
+                <div class="flex justify-between items-center mb-4">
+                    <h3 class="text-xl font-bold neon-text">ПРЕМИУМ</h3>
+                </div>
+                <div class="space-y-4">
+                    <div>
+                        <p class="text-gray-300">3 месяца</p>
+                        <p class="text-2xl font-bold neon-text">10$</p>
+                    </div>
+                    <div>
+                        <p class="text-gray-300">6 месяцев</p>
+                        <p class="text-2xl font-bold neon-text">12$</p>
+                    </div>
+                    <div>
+                        <p class="text-gray-300">12 месяцев</p>
+                        <p class="text-2xl font-bold neon-text">27$</p>
+                    </div>
+                </div>
+                <a href="https://t.me/fuckedtrip" class="mt-6 w-full py-2 bg-purple-900 hover:bg-purple-700 rounded-md transition duration-300 flex items-center justify-center hover:shadow-lg hover:shadow-purple-900/50">
+                    Купить
+                </a>
+            </div>
+        </div>
+
+        <!-- TON Section -->
+        <div class="text-center mb-16 mt-20" data-aos="fade-down">
+            <h2 class="text-2xl md:text-3xl neon-text">TON / $</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-20" data-aos="fade-up">
+            <!-- TON Card -->
+            <div class="bg-black p-6 rounded-lg neon-box">
+                <div class="flex justify-between items-center mb-4">
+                    <h3 class="text-xl font-bold neon-text">TON</h3>
+                </div>
+                <div class="space-y-2">
+                    <p class="text-gray-300">1 TON</p>
+                    <p class="text-2xl font-bold neon-text">250₽</p>
+                </div>
+                <a href="https://t.me/fuckedtrip" class="mt-6 w-full py-2 bg-purple-900 hover:bg-purple-700 rounded-md transition duration-300 flex items-center justify-center hover:shadow-lg hover:shadow-purple-900/50">
+                    Купить
+                </a>
+            </div>
+
+            <!-- USD Card -->
+            <div class="bg-black p-6 rounded-lg neon-box">
+                <div class="flex justify-between items-center mb-4">
+                    <h3 class="text-xl font-bold neon-text">$</h3>
+                </div>
+                <div class="space-y-2">
+                    <p class="text-gray-300">1 $</p>
+                    <p class="text-2xl font-bold neon-text">70₽</p>
+                </div>
+                <a href="https://t.me/fuckedtrip" class="mt-6 w-full py-2 bg-purple-900 hover:bg-purple-700 rounded-md transition duration-300 flex items-center justify-center">
+                    Купить
+                </a>
+            </div>
+        </div>
+
+        <!-- Stars Section -->
+        <div class="text-center mb-16 mt-20" data-aos="fade-down">
+            <h2 class="text-2xl md:text-3xl neon-text">ЗВЕЗДЫ</h2>
+        </div>
+
+        <div class="grid grid-cols-1 gap-8 mb-20" data-aos="fade-up">
+            <!-- Stars Card -->
+            <div class="bg-black p-6 rounded-lg neon-box max-w-md mx-auto">
+                <div class="flex justify-between items-center mb-4">
+                    <h3 class="text-xl font-bold neon-text">ЗВЕЗДЫ</h3>
+                </div>
+                <div class="space-y-4">
+                    <div>
+                        <p class="text-gray-300">1 звезда</p>
+                        <p class="text-2xl font-bold neon-text">1.3₽</p>
+                    </div>
+                    <div>
+                        <p class="text-gray-300">от 200 звезд</p>
+                        <p class="text-2xl font-bold neon-text">1.2₽ за штуку</p>
+                    </div>
+                </div>
+                <a href="https://t.me/fuckedtrip" class="mt-6 w-full py-2 bg-purple-900 hover:bg-purple-700 rounded-md transition duration-300 flex items-center justify-center">
+                    Купить
+                </a>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="mt-16 text-center text-gray-500" data-aos="fade-up">
+            <p>© 2023 SIZED SHOP. Все права защищены.</p>
+        </div>
+    </div>
+
+    <script>
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out'
+        });
+        feather.replace();
+    </script>
+</body>
+</html>
